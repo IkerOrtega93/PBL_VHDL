@@ -1,0 +1,15 @@
+# Salidas de compilación de Vitis
+Vitis/*/build/
+Vitis/*/export/
+Vitis/*/logs/
+Vitis/*/_ide/.wsdata/
+Vitis/*/_ide/logs/
+Vitis/*/src/.cache/
+.vitisWorkspace.json
+
+# Restos de Vivado
+.Xil/
+*.jou
+*.log
+*.str
+*.dmp
