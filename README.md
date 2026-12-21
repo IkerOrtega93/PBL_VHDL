@@ -33,7 +33,7 @@ Si la temperatura llega a 35 °C, el firmware para el motor y la OLED muestra un
 | [Catálogo de IP](Documentacion/IPS/README.md) | Fichas de función, puertos, registros y uso. |
 | [Guía del proyecto](Documentacion/README_Proyecto.md) y [guía de Vitis](Documentacion/README_Vitis.md) | Uso desde la placa y descripción de los módulos del firmware. |
 | [Regulador PI](Documentacion/REGULADOR/README.md) | Interfaz AXI, ajustes y funcionamiento del regulador. |
-| [Enunciado](enunciado.pdf) y [diagrama de bloques](dise%C3%B1o.pdf) | Referencias de la práctica y del diseño en Vivado. |
+| [Diagrama de bloques](dise%C3%B1o.pdf) | Esquema del diseño en Vivado. |
 | [`entrega/`](entrega/) | Documentos de la entrega. |
 
 El XSA se exportó con Vivado 2025.2. Abre o importa `PLAT_PBL_V11` y `app_PBL_VHDL_V14` en Vitis. Si la plataforma solicita el hardware, selecciona el XSA de la raíz. Compila primero la plataforma y después la aplicación para el dominio `standalone_ps7_cortexa9_0`. Ejecuta la aplicación en la PYNQ-Z2 mediante JTAG. [Exportación de hardware](XSA_PBL_V11.xsa)

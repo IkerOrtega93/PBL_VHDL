@@ -64,7 +64,7 @@ La aplicación escribe cada 0,5 s una línea CSV con `t_ms;estado;vis;modo;consi
 | [app_PBL_VHDL_V14](../Vitis/app_PBL_VHDL_V14/) | Aplicación C que se compila y ejecuta desde Vitis. |
 | [PLAT_PBL_V11](../Vitis/PLAT_PBL_V11/) | Plataforma de Vitis que aporta el dominio para el Cortex-A9 y los archivos de soporte de la aplicación. |
 | [XSA_PBL_V11.xsa](../XSA_PBL_V11.xsa) | Exportación del diseño de hardware para Vitis. |
-| [Enunciado](../enunciado.pdf) y [diagrama de bloques](../dise%C3%B1o.pdf) | Requisitos de la práctica y esquema del diseño. |
+| [Diagrama de bloques](../dise%C3%B1o.pdf) | Esquema del diseño en Vivado. |
 | [Puertos y pines](README_puertos_y_pines.md) | Conexiones de la PYNQ-Z2, sensores y actuadores. |
 | [Aplicación C de Vitis](README_Vitis.md) | Archivos de la aplicación y descripción de cada función. |
 | [Catálogo de IP](IPS/README.md) | Inventario, puertos, registros y uso de cada IP. |
